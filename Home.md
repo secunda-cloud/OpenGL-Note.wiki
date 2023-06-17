@@ -1,1 +1,1 @@
-Welcome to the OpenGL-Note wiki!
+[基础概念](https://github.com/secunda-cloud/OpenGL-Note/wiki/%E5%9F%BA%E7%A1%80%E6%A6%82%E5%BF%B5)
